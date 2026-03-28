@@ -1,0 +1,89 @@
+/* Page styling */
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+/* Heading */
+h2{
+  text-align: center;
+  margin-top: 20px;
+  color: #333;
+}
+
+/* Room container (centers cards) */
+.room-container {
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;           /* responsive for small screens */
+  margin-top: 30px;
+}
+
+/* Card styling */
+.room-card {
+  width: 250px;
+  border: 1px solid #ddd;
+  padding: 15px;
+  text-align: center;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+/* Hover effect */
+.room-card:hover{
+  transform: scale(1.05);
+}
+
+/* Image styling */
+.room-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Room title */
+.room-card h3{
+  margin-top: 10px;
+  color: #444;
+}
+
+/* Feature list */
+.room-card ul{
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+.room-card li{
+  font-size: 14px;
+  color: #666;
+}
+
+/* Button styling */
+.room-card button{
+  margin-top: 10px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.room-card button:hover{
+  background-color: #0056b3;
+}
+
+/* Back button */
+button.back-btn{
+  display: block;
+  margin: 30px auto;
+  padding: 8px 20px;
+}

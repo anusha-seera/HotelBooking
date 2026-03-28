@@ -1,0 +1,64 @@
+/* Page background */
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+}
+
+/* Main container (first div in component) */
+div[style]{
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Title */
+h2{
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* Booking cards (inner divs) */
+div[style] > div{
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-left: 5px solid #007bff;
+  transition: transform 0.2s;
+}
+
+/* Hover effect */
+div[style] > div:hover{
+  transform: translateY(-3px);
+}
+
+/* Hotel name */
+div[style] > div h3{
+  margin: 0;
+  color: #222;
+}
+
+/* Paragraph text */
+div[style] > div p{
+  margin: 5px 0;
+  color: #555;
+}
+
+/* Cancel button */
+button{
+  margin-top: 10px;
+  padding: 7px 14px;
+  border: none;
+  border-radius: 5px;
+  background-color: #ff4d4d;
+  color: white;
+  cursor: pointer;
+}
+
+/* Button hover */
+button:hover{
+  background-color: #cc0000;
+}
